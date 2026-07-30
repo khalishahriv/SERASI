@@ -43,7 +43,7 @@ function MainLayout() {
 
             <main className="main">
 
-                <Header/>
+                <Header onMenuClick={() => setOpen(true)} />
 
                 <div className="content">
 
