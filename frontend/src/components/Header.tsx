@@ -1,21 +1,12 @@
-import { Menu } from "lucide-react";
-
-interface HeaderProps {
-    onMenuClick: () => void;
-}
-
-function Header({ onMenuClick }: HeaderProps) {
+function Header() {
 
     return (
 
         <header className="header">
 
-            <button
-                className="hamburger"
-                onClick={onMenuClick}
-            >
-                <Menu size={24}/>
-            </button>
+            <h2>
+                Sistem Rekomendasi Penempatan Unit Kerja Perawat
+            </h2>
 
         </header>
 
