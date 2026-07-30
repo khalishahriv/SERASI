@@ -19,7 +19,7 @@ function MainLayout() {
                 className="hamburger"
                 onClick={() => setOpen(true)}
             >
-                <Menu size={26}/>
+                <Menu size={20}/>
             </button>
 
             <div
