@@ -195,6 +195,14 @@
 
     }
 
+    .hamburger.hide{
+
+    opacity:0;
+
+    pointer-events:none;
+
+}
+
     .hamburger{
 
         display:flex;
@@ -225,21 +233,21 @@
 
     .sidebar-mobile{
 
-    display:block;
+        display:block;
 
-    position:fixed;
+        position:fixed;
 
-    top:0;
-    left:-270px;
+        top:0;
+        left:-270px;
 
-    width:270px;
-    height:100vh;
+        width:270px;
+        height:100vh;
 
-    overflow:hidden;  
+        overflow:hidden;  
 
-    transition:left .3s ease;
+        transition:left .3s ease;
 
-    z-index:1001;
+        z-index:1001;
 
     }
 
@@ -299,14 +307,5 @@
 
     }
 
-    .hamburger.hide{
-
-    opacity:0;
-
-    pointer-events:none;
-
-    transition:.2s;
-
-    }
 
 }
