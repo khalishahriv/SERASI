@@ -26,10 +26,10 @@ function MainLayout() {
                 className={`sidebar-mobile ${open ? "show" : ""}`}
             >
                 <button
-                    className="close-btn"
-                    onClick={() => setOpen(false)}
+                    className={`hamburger ${open ? "hide" : ""}`}
+                    onClick={() => setOpen(true)}
                 >
-                    ✕
+                    <Menu size={20}/>
                 </button>
 
                 <Sidebar/>
