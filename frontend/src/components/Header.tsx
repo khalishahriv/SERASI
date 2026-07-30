@@ -4,9 +4,6 @@ function Header() {
 
         <header className="header">
 
-            <h2>
-            </h2>
-
         </header>
 
     );

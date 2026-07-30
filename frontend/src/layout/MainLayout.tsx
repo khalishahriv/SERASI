@@ -45,7 +45,7 @@ function MainLayout() {
 
             <main className="main">
 
-                <Header />
+                <Header/>
 
                 <div className="content">
 
