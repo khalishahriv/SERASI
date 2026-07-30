@@ -1,4 +1,6 @@
 import { Outlet } from "react-router-dom";
+import { useState } from "react";
+import { Menu } from "lucide-react";
 
 import Sidebar from "../components/Sidebar";
 import Header from "../components/Header";
@@ -7,19 +9,45 @@ import "../styles/layout.css";
 
 function MainLayout() {
 
+    const [open, setOpen] = useState(false);
+
     return (
 
         <div className="layout">
 
-            <Sidebar />
+            <button
+                className="hamburger"
+                onClick={() => setOpen(true)}
+            >
+                <Menu size={26}/>
+            </button>
+
+            <div
+                className={`sidebar-mobile ${open ? "show" : ""}`}
+            >
+                <button
+                    className="close-btn"
+                    onClick={() => setOpen(false)}
+                >
+                    ✕
+                </button>
+
+                <Sidebar/>
+            </div>
+
+            <div className="sidebar-desktop">
+
+                <Sidebar/>
+
+            </div>
 
             <main className="main">
 
-                <Header />
+                <Header/>
 
                 <div className="content">
 
-                    <Outlet />
+                    <Outlet/>
 
                 </div>
 

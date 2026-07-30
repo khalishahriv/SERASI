@@ -71,12 +71,6 @@ function Sidebar() {
 
             </nav>
 
-            <div className="sidebar-footer">
-
-                Versi 1.0
-
-            </div>
-
         </aside>
     );
 }
