@@ -182,6 +182,18 @@
 
 @media (max-width:768px){
 
+    .sidebar-mobile .sidebar{
+
+    padding-top:70px;
+
+    }
+
+    .sidebar-mobile .sidebar-top{
+
+    margin-top:0px;
+
+    }
+
     .sidebar-desktop{
 
         display:none;
