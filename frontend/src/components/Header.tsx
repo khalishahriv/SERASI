@@ -5,7 +5,6 @@ function Header() {
         <header className="header">
 
             <h2>
-                Sistem Rekomendasi Penempatan Unit Kerja Perawat
             </h2>
 
         </header>
