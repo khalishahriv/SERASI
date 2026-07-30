@@ -16,23 +16,25 @@ function MainLayout() {
         <div className="layout">
 
             <button
-                className="hamburger"
-                onClick={() => setOpen(true)}
-            >
-                <Menu size={20}/>
-            </button>
+            className={`hamburger ${open ? "hide" : ""}`}
+            onClick={() => setOpen(true)}
+        >
+            <Menu size={20}/>
+        </button>
 
             <div
                 className={`sidebar-mobile ${open ? "show" : ""}`}
             >
+
                 <button
-                    className={`hamburger ${open ? "hide" : ""}`}
-                    onClick={() => setOpen(true)}
+                    className="close-btn"
+                    onClick={() => setOpen(false)}
                 >
-                    <Menu size={20}/>
+                    ✕
                 </button>
 
                 <Sidebar/>
+
             </div>
 
             <div className="sidebar-desktop">
