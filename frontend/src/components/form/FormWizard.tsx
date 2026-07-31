@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 
 import PersonalInfoStep from "./PersonalInfoStep";
@@ -31,6 +31,15 @@ function FormWizard() {
 
     const [step, setStep] = useState(1);
     const [loading, setLoading] = useState(false);
+
+    useEffect(() => {
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth",
+        });
+
+    }, [step]);
 
     const totalAnswered = answeredQuestions(
 
